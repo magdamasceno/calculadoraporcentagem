@@ -1,4 +1,8 @@
 import streamlit as st
+
+st.set_page_config(initial_sidebar_state="collapsed") # Esconde a barra lateral se houver
+st.stop() # Interrompe tudo, deixando a tela vazia
+import streamlit as st
  
 st.title("Calculadora de Performance")
  
